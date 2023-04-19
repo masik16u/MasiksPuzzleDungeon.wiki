@@ -3,6 +3,16 @@
 <details>
   <summary>The top part of the start room generates on the surface:</summary>
   <img src="https://user-images.githubusercontent.com/79841266/233152886-c1e20472-4c69-4cd5-a3c2-f708de59e0ca.png">
+  <p><i>&emsp;"How to get inside?"</i></p>
+  <details>
+    <summary>Hint</summary>
+    <p><i>&emsp;"There are cracks in the floor maybe I can find something there"</i></p>
+  </details>
+  <details>
+    <summary>Solution</summary>
+    <img src="https://user-images.githubusercontent.com/79841266/233157794-7a660521-78c9-40f0-8e21-c6bf2f6f335a.png">
+    <p>&emsp;Under this pillar, there is a lever that opens the door:</p>
+  </details>
 </details>
 <details>
   <summary>The bottom part of the start room generates underground:</summary>
