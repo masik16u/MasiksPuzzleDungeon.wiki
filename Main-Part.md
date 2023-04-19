@@ -7,6 +7,7 @@
 <details>
   <summary>The bottom part of the start room generates underground:</summary>
   <img src="https://user-images.githubusercontent.com/79841266/233152910-1cec4b35-b984-4bbc-864d-08511dfa4aee.png">
+
   <img src="https://user-images.githubusercontent.com/79841266/233152927-da256548-f945-44ba-8005-7547f3c13f70.png">
 </details>
 
