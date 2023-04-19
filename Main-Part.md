@@ -1,9 +1,9 @@
 # Start
 
 The top part of the start room generates on the surface:
-![area_render_7_](https://user-images.githubusercontent.com/79841266/233151438-f0e705f3-81b3-46e1-a3b2-73785b6fd909.png)
-![area_render_5_](https://user-images.githubusercontent.com/79841266/233151502-ce3f5157-6156-4db1-8527-c9c49b99b672.png)
-![area_render_6_](https://user-images.githubusercontent.com/79841266/233151520-9a2c89ca-750e-4730-8d56-746eacc9b4d2.png)
+![start_top](https://user-images.githubusercontent.com/79841266/233152886-c1e20472-4c69-4cd5-a3c2-f708de59e0ca.png)
+![start_mid](https://user-images.githubusercontent.com/79841266/233152910-1cec4b35-b984-4bbc-864d-08511dfa4aee.png)
+![start_bot](https://user-images.githubusercontent.com/79841266/233152927-da256548-f945-44ba-8005-7547f3c13f70.png)
 
 # Puzzle Rooms:
 
