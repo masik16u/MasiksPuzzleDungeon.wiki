@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/lEY7hcc.png)
 
-Masik's Puzzle Dungeon is a mod that adds a new dungeon, focused on Redstone(puzzles and other stuff). It has two parts main and overgrown. It is not guaranteed to find an overgrown part.
+Masik's Puzzle Dungeon is a mod that adds a new dungeon, focused on Redstone(puzzles and other stuff). It is procedurally generated and has two parts: main and overgrown. It is not guaranteed to find an overgrown part.
 
 The dungeon is located in the Jungle biome 2000-6000 blocks away from the spawn.
 
