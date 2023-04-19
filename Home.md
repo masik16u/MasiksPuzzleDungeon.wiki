@@ -2,7 +2,8 @@
 
 ![](https://i.imgur.com/lEY7hcc.png)
 
-Masik's Puzzle Dungeon is a mod that adds a new dungeon, focused on Redstone puzzles and other builds. It is located in the Jungle biome 2000-6000 blocks away from the spawn.
+Masik's Puzzle Dungeon is a mod that adds a new dungeon, focused on Redstone(puzzles and other stuff).
+The dungeon is located in the Jungle biome 2000-6000 blocks away from the spawn.
 
 There is a 50% chance to find a "Jungle Explorer Map", that leads to this dungeon, in a shipwreck map chest.
 
