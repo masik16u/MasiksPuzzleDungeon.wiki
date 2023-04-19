@@ -1,6 +1,6 @@
-# Start
+"Jungle Explorer Map" leads to this room, which contains of two parts: top and bottom. The first one is an entrance and the second one is a crossroad, that leads to 4 connectors, that lead to the main part of the dungeon and to the overgrown part(25% chance).
 
-## Surface Part
+# Surface Part
 
 ![start_top](https://user-images.githubusercontent.com/79841266/233158764-91d91418-e566-4fb7-be75-0147ec1fd3ae.png)
 
@@ -16,7 +16,7 @@ _"But how to get inside?"_
   <img src="https://user-images.githubusercontent.com/79841266/233157794-7a660521-78c9-40f0-8e21-c6bf2f6f335a.png">
 </details>
 
-## Underground Part
+# Underground Part
 
 Broken ladder:
 
@@ -27,10 +27,3 @@ _P.S. It is possible to climb back_
 Crossroad:
 
 ![start_bot](https://user-images.githubusercontent.com/79841266/233159453-87365bd1-e470-4cbd-a636-8bcd6f305fa0.png)
-
-
-# Puzzle Rooms:
-
-# Misc Rooms:
-
-# Hallways:
