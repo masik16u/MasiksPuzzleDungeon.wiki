@@ -1,4 +1,4 @@
-# Welcome to Masik's Puzzle Dungeon Wiki!
+# Masik's Puzzle Dungeon!
 
 ![](https://i.imgur.com/lEY7hcc.png)
 
