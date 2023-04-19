@@ -1,27 +1,33 @@
 # Start
 
+## The top part of the start room generates on the surface:
+
+![start_top](https://user-images.githubusercontent.com/79841266/233158764-91d91418-e566-4fb7-be75-0147ec1fd3ae.png)
+
+_"But how to get inside?"_
+
 <details>
-  <summary>The top part of the start room generates on the surface:</summary>
-  <img src="https://user-images.githubusercontent.com/79841266/233152886-c1e20472-4c69-4cd5-a3c2-f708de59e0ca.png">
-  <p><i>&emsp;"How to get inside?"</i></p>
-  <details>
-    <summary>&emsp;Hint</summary>
-    <p><i>&emsp;"There are cracks in the floor maybe I can find something there"</i></p>
-  </details>
-  <details>
-    <summary>&emsp;Solution</summary>
-    <p>&emsp;Under this pillar, there is a lever that opens the door:</p>
-    <img src="https://user-images.githubusercontent.com/79841266/233157794-7a660521-78c9-40f0-8e21-c6bf2f6f335a.png">
-  </details>
+  <summary>&emsp;Hint</summary>
+  <p><i>&emsp;"There are cracks in the floor maybe I can find something there"</i></p>
 </details>
 <details>
-  <summary>The bottom part of the start room generates underground:</summary>
-  <p>&emsp;Broken ladder:</p>
-  <img src="https://user-images.githubusercontent.com/79841266/233152910-1cec4b35-b984-4bbc-864d-08511dfa4aee.png">
-  <p><i>&emsp;P.S. It is possible to climb back</i></p>
-  <p>&emsp;Crossroad:</p>
-  <img src="https://user-images.githubusercontent.com/79841266/233152927-da256548-f945-44ba-8005-7547f3c13f70.png">
+  <summary>&emsp;Solution</summary>
+  <p>&emsp;Under this pillar, there is a lever that opens the door:</p>
+  <img src="https://user-images.githubusercontent.com/79841266/233157794-7a660521-78c9-40f0-8e21-c6bf2f6f335a.png">
 </details>
+
+## The bottom part of the start room generates underground:
+
+### Broken ladder:
+
+![start_mid](https://user-images.githubusercontent.com/79841266/233159340-741b164f-8df0-493e-82a3-01feae8650b7.png)
+
+_P.S. It is possible to climb back_
+
+### Crossroad:
+
+![start_bot](https://user-images.githubusercontent.com/79841266/233159453-87365bd1-e470-4cbd-a636-8bcd6f305fa0.png)
+
 
 # Puzzle Rooms:
 
