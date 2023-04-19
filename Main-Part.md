@@ -2,7 +2,7 @@
 
 <details>
   <summary>The top part of the start room generates on the surface:</summary>
-  ![start_top](https://user-images.githubusercontent.com/79841266/233152886-c1e20472-4c69-4cd5-a3c2-f708de59e0ca.png)
+  <img src="https://user-images.githubusercontent.com/79841266/233152886-c1e20472-4c69-4cd5-a3c2-f708de59e0ca.png">
 </details>
 <details>
   <summary>The bottom part of the start room generates underground:</summary>
