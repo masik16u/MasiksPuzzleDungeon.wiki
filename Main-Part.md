@@ -1,1 +1,7 @@
-Main part
+# Start
+
+# Puzzle Rooms:
+
+# Misc Rooms:
+
+# Hallways:
