@@ -1,6 +1,6 @@
 # Start
 
-## The top part of the start room generates on the surface:
+## Surface Part
 
 ![start_top](https://user-images.githubusercontent.com/79841266/233158764-91d91418-e566-4fb7-be75-0147ec1fd3ae.png)
 
@@ -12,11 +12,11 @@ _"But how to get inside?"_
 </details>
 <details>
   <summary>&emsp;Solution</summary>
-  <p>&emsp;Under this pillar, there is a lever that opens the door:</p>
+  <p><i>&emsp;"I saw a lever under this pillar I wonder, what is it for"</i></p>
   <img src="https://user-images.githubusercontent.com/79841266/233157794-7a660521-78c9-40f0-8e21-c6bf2f6f335a.png">
 </details>
 
-## The bottom part of the start room generates underground:
+## Underground Part
 
 ### Broken ladder:
 
