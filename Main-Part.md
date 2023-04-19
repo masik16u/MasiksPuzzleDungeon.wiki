@@ -18,13 +18,13 @@ _"But how to get inside?"_
 
 ## Underground Part
 
-### Broken ladder:
+Broken ladder:
 
 ![start_mid](https://user-images.githubusercontent.com/79841266/233159340-741b164f-8df0-493e-82a3-01feae8650b7.png)
 
 _P.S. It is possible to climb back_
 
-### Crossroad:
+Crossroad:
 
 ![start_bot](https://user-images.githubusercontent.com/79841266/233159453-87365bd1-e470-4cbd-a636-8bcd6f305fa0.png)
 
